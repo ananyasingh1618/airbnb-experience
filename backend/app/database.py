@@ -18,7 +18,10 @@ from sqlalchemy.engine import Engine
 from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 
 BACKEND_DIR = Path(__file__).resolve().parent.parent
-DEFAULT_URL = f"sqlite:///{BACKEND_DIR / 'airbnb.db'}"
+# Vercel's filesystem is read-only apart from /tmp, so the demo database lives there.
+ON_VERCEL = bool(os.getenv("VERCEL"))
+DB_DIR = Path("/tmp") if ON_VERCEL else BACKEND_DIR
+DEFAULT_URL = f"sqlite:///{DB_DIR / 'airbnb.db'}"
 DATABASE_URL = os.getenv("DATABASE_URL", DEFAULT_URL)
 
 

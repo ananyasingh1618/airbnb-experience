@@ -10,13 +10,18 @@ from sqlalchemy.exc import OperationalError
 
 from . import models  # noqa: F401  (register tables)
 from .core import ApiError
-from .database import Base, engine
+from .database import ON_VERCEL, Base, engine
 from .routers import bookings, listings, misc
 
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     Base.metadata.create_all(engine)
+    if ON_VERCEL:
+        # There is no start command to run seed.py, so each new instance seeds itself.
+        from seed import run as seed_demo_data
+
+        seed_demo_data()
     yield
 
 
