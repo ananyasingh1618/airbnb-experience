@@ -6,6 +6,12 @@ A clone of the Airbnb stays experience built with Next.js, FastAPI and SQLite. G
 
 **Live demo:** https://airbnb-experience-psi.vercel.app · **API docs:** https://stays-demo-api.vercel.app/docs
 
+## Demo
+
+[![Walkthrough of the Airbnb Clone](docs/demo.gif)](docs/demo.mp4)
+
+[Watch the walkthrough with voiceover (41 s)](docs/demo.mp4). Built from screenshots of the live site, with a text-to-speech narration.
+
 ## Features
 
 - **Explore:** photo-led responsive grid (4 / 3 / 2 / 1 columns), 10 categories, sorting, pagination, skeleton / empty / error states.
