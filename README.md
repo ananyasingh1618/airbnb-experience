@@ -8,9 +8,9 @@ A clone of the Airbnb stays experience built with Next.js, FastAPI and SQLite. G
 
 ## Demo
 
-[![Walkthrough of the Airbnb Clone](docs/demo.gif)](docs/demo.mp4)
+[![Walkthrough of the Airbnb Clone](docs/demo.gif)](https://airbnb-experience-psi.vercel.app/demo.mp4)
 
-[Watch the walkthrough with voiceover (41 s)](docs/demo.mp4). Built from screenshots of the live site, with a text-to-speech narration.
+[Watch the walkthrough with voiceover (41 s)](https://airbnb-experience-psi.vercel.app/demo.mp4). Built from screenshots of the live site, with a text-to-speech narration.
 
 ## Features
 
